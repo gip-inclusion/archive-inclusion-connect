@@ -503,9 +503,9 @@ requests==2.34.2 \
     --hash=sha256:2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0 \
     --hash=sha256:f288924cae4e29463698d6d60bc6a4da69c89185ad1e0bcc4104f584e960b9ed
     # via django-oauth-toolkit
-sentry-sdk==2.75.0 \
-    --hash=sha256:9a10e97de2cbd42ad7e4a6e02a0d5af19de9811eb02445077d41ba14c08e170c \
-    --hash=sha256:c38ac2d4b2435c11da821e173bb9d9088c98f41ae92f559ce0e424170a8e1a29
+sentry-sdk==3.0.1 \
+    --hash=sha256:f70e3b7e789e2bfbb8d5614615037ab73303647aa7f782cc442452c6289696d7 \
+    --hash=sha256:feb0c131d2e497842e968f13363ef5f065f61d2517be005328766bc00e28e4b8
     # via -r base.in
 sqlparse==0.6.1 \
     --hash=sha256:3be5a72d04c873d690d7c6dedd33d6fae2ef82759881ceec02fc2efd0cba564f \
